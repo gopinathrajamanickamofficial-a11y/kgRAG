@@ -1,7 +1,0 @@
-import{o as e}from"./rolldown-runtime.BCiCTKAo.js";import{i as t,t as n}from"./emotion-styled.browser.esm.DdOkyKg_.js";import{r}from"./emotion-is-prop-valid.esm.CkL99N7j.js";import{n as i,t as a}from"./Particles.kN9cr3_p.js";import{t as o}from"./UriUtil.C29n9yRE.js";import{i as s}from"./emotion-react.browser.esm.CEUlsMCX.js";var c=e(r(),1),l=new URL(`../media/flake-0.DgWaVvm5.png`,import.meta.url).href,u=new URL(`../media/flake-1.B2r5AHMK.png`,import.meta.url).href,d=new URL(`../media/flake-2.BnWSExPC.png`,import.meta.url).href,f=150,p=150,m=10,h=90,g=4e3,_=(e,t=0)=>Math.random()*(e-t)+t,v=()=>s(`from{transform:translateY(0)
-      rotateX(`,_(360),`deg)
-      rotateY(`,_(360),`deg)
-      rotateZ(`,_(360),`deg);}to{transform:translateY(calc(100vh + `,f,`px))
-      rotateX(0)
-      rotateY(0)
-      rotateZ(0);}`),y=n(`img`,{target:`e1jrjfc20`})(({theme:e})=>({position:`fixed`,top:`-150px`,marginLeft:`-75px`,zIndex:e.zIndices.balloons,left:`${_(h,m)}vw`,animationDelay:`${_(g)}ms`,height:`${f}px`,width:`${p}px`,pointerEvents:`none`,animationDuration:`3000ms`,animationName:v(),animationTimingFunction:`ease-in`,animationDirection:`normal`,animationIterationCount:1,opacity:1})),b=100,x=[l,u,d],S=x.length,C=(0,c.memo)(({particleType:e,resourceCrossOriginMode:n})=>{let r=x[e];return t(y,{src:r,crossOrigin:o(n,r)})}),w=(0,c.memo)(function({scriptRunId:e}){return t(i,{children:t(a,{className:`stSnow`,"data-testid":`stSnow`,scriptRunId:e,numParticleTypes:S,numParticles:100,ParticleComponent:C})})});export{b as NUM_FLAKES,w as default};

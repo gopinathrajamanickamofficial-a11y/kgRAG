@@ -1,58 +1,21 @@
-# Environment variables and API credentials
+# Virtual environment
+.venv/
+venv/
+
+# API keys and credentials
 .env
 .env.*
 !.env.example
-.streamlit/secrets.toml
-*Neo4j*.txt
-*neo4j*credentials*
-*credentials.json
 
-# Python virtual environments
-.venv/
-venv/
-env/
-
-# Python cache and compiled files
+# Python cache
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
 
-# Python testing and coverage
-.pytest_cache/
-.coverage
-htmlcov/
-.coverage.*
+# macOS
+.DS_Store
 
-# Generated knowledge graph files
+# Generated graph
 agri_knowledge_graph.html
 
-# Local graph storage (NetworkX - future implementation)
-*.gpickle
-*.graphml
-*.gexf
-*.pkl
-*.pickle
-
-# Local databases
-*.db
-*.sqlite
-*.sqlite3
-
-# Application logs
-*.log
-logs/
-
-# IDE and editor settings
-.vscode/
-.idea/
-
-# macOS system files
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Temporary files
-*.tmp
-*.bak
-*.swp
+# Streamlit secrets
+.streamlit/secrets.toml

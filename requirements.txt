@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-experimental
+langchain-text-splitters
+langchain-neo4j
+langsmith
+neo4j
+networkx
+streamlit
+beautifulsoup4
+requests
+python-dotenv
+pydantic>=2,<3
+pyvis

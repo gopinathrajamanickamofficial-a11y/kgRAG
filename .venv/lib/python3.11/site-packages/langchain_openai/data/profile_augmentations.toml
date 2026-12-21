@@ -1,0 +1,115 @@
+provider = "openai"
+
+[overrides]
+image_url_inputs = true
+pdf_inputs = true
+pdf_tool_message = true
+image_tool_message = true
+tool_choice = true
+tool_call_streaming = true
+
+[overrides."gpt-5.2-pro"]
+max_input_tokens = 272000
+reasoning_effort_levels = ["none", "low", "medium", "high", "xhigh"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.1"]
+max_input_tokens = 272000
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.2"]
+max_input_tokens = 272000
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.3-codex"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.4"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.4-mini"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.4-nano"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.4-pro"]
+reasoning_effort_levels = ["none", "low", "medium", "high", "xhigh"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.5"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.5-pro"]
+reasoning_effort_levels = ["none", "low", "medium", "high", "xhigh"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.6"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.6-luna"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.6-sol"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-5.6-terra"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6-astra"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6-sol"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6-luna"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-4.1"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-4.1-mini"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6.1-sol"]
+reasoning_effort_default = "medium"
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6.2-astra"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6.2-sol"]
+mid_conversation_system_messages = true
+mid_conversation_tools = true
+
+[overrides."gpt-6.3-astra"]
+reasoning_effort_default = "medium"

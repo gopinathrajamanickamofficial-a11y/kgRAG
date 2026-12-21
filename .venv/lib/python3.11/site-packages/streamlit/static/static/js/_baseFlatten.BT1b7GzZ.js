@@ -1,0 +1,1 @@
+import{D as e,f as t}from"./isArrayLikeObject.B3Zf3PTL.js";import{i as n}from"./isSymbol.CmW3dkoN.js";import{r}from"./toString.tRXNBxtF.js";var i=n?n.isConcatSpreadable:void 0;function a(t){return r(t)||e(t)||!!(i&&t&&t[i])}function o(e,n,r,i,s){var c=-1,l=e.length;for(r||=a,s||=[];++c<l;){var u=e[c];n>0&&r(u)?n>1?o(u,n-1,r,i,s):t(s,u):i||(s[s.length]=u)}return s}export{o as t};

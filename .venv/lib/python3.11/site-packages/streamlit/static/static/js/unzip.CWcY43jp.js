@@ -1,0 +1,1 @@
+import{O as e,t,u as n}from"./isArrayLikeObject.B3Zf3PTL.js";import{i as r}from"./toString.tRXNBxtF.js";import{t as i}from"./_baseProperty.BV6HSwpm.js";var a=Math.max;function o(o){if(!(o&&o.length))return[];var s=0;return o=n(o,function(e){if(t(e))return s=a(e.length,s),!0}),e(s,function(e){return r(o,i(e))})}export{o as t};
